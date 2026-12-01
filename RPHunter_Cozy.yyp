@@ -1,0 +1,406 @@
+{
+  "$GMProject": "v1",
+  "%Name": "RPHunter_Cozy",
+  "AudioGroups": [
+    {
+      "$GMAudioGroup": "v1",
+      "%Name": "audiogroup_default",
+      "exportDir": "",
+      "name": "audiogroup_default",
+      "resourceType": "GMAudioGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    }
+  ],
+  "configs": {
+    "children": [],
+    "name": "Default"
+  },
+  "defaultScriptType": 1,
+  "Folders": [
+    {
+      "$GMFolder": "",
+      "%Name": "Sprites",
+      "folderPath": "folders/Sprites.yy",
+      "name": "Sprites",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Personajes",
+      "folderPath": "folders/Sprites/Personajes.yy",
+      "name": "Personajes",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Fondos",
+      "folderPath": "folders/Sprites/Fondos.yy",
+      "name": "Fondos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Entorno",
+      "folderPath": "folders/Sprites/Entorno.yy",
+      "name": "Entorno",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Objetos",
+      "folderPath": "folders/Objetos.yy",
+      "name": "Objetos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Sistema",
+      "folderPath": "folders/Objetos/Sistema.yy",
+      "name": "Sistema",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Personajes",
+      "folderPath": "folders/Objetos/Personajes.yy",
+      "name": "Personajes",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Mundo",
+      "folderPath": "folders/Objetos/Mundo.yy",
+      "name": "Mundo",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Interactivos",
+      "folderPath": "folders/Objetos/Interactivos.yy",
+      "name": "Interactivos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Entorno",
+      "folderPath": "folders/Objetos/Entorno.yy",
+      "name": "Entorno",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Salas",
+      "folderPath": "folders/Salas.yy",
+      "name": "Salas",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Scripts",
+      "folderPath": "folders/Scripts.yy",
+      "name": "Scripts",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Sonidos",
+      "folderPath": "folders/Sonidos.yy",
+      "name": "Sonidos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "ForcedPrefabProjectReferences": [],
+  "IncludedFiles": [],
+  "isEcma": false,
+  "LibraryEmitters": [],
+  "MetaData": {
+    "IDEVersion": "2026.1.1.34"
+  },
+  "name": "RPHunter_Cozy",
+  "resources": [
+    {
+      "id": {
+        "name": "spr_hero_idle",
+        "path": "sprites/spr_hero_idle/spr_hero_idle.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_hero_walk",
+        "path": "sprites/spr_hero_walk/spr_hero_walk.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_hero_jump",
+        "path": "sprites/spr_hero_jump/spr_hero_jump.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ground",
+        "path": "sprites/spr_ground/spr_ground.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_tree_sage",
+        "path": "sprites/spr_tree_sage/spr_tree_sage.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_tree_rose",
+        "path": "sprites/spr_tree_rose/spr_tree_rose.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_cottage_rose",
+        "path": "sprites/spr_cottage_rose/spr_cottage_rose.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_cottage_blue",
+        "path": "sprites/spr_cottage_blue/spr_cottage_blue.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_flowers",
+        "path": "sprites/spr_flowers/spr_flowers.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_bush",
+        "path": "sprites/spr_bush/spr_bush.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_lantern",
+        "path": "sprites/spr_lantern/spr_lantern.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_checkpoint",
+        "path": "sprites/spr_checkpoint/spr_checkpoint.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_sanctuary",
+        "path": "sprites/spr_sanctuary/spr_sanctuary.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_firefly",
+        "path": "sprites/spr_firefly/spr_firefly.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ruin",
+        "path": "sprites/spr_ruin/spr_ruin.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_elder",
+        "path": "sprites/spr_elder/spr_elder.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_bg_village",
+        "path": "sprites/spr_bg_village/spr_bg_village.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_bg_forest",
+        "path": "sprites/spr_bg_forest/spr_bg_forest.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_bg_ruins",
+        "path": "sprites/spr_bg_ruins/spr_bg_ruins.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_world",
+        "path": "objects/obj_world/obj_world.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_player",
+        "path": "objects/obj_player/obj_player.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_solid",
+        "path": "objects/obj_solid/obj_solid.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_firefly",
+        "path": "objects/obj_firefly/obj_firefly.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_checkpoint",
+        "path": "objects/obj_checkpoint/obj_checkpoint.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_sanctuary",
+        "path": "objects/obj_sanctuary/obj_sanctuary.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_elder",
+        "path": "objects/obj_elder/obj_elder.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_tree_sage",
+        "path": "objects/obj_tree_sage/obj_tree_sage.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_tree_rose",
+        "path": "objects/obj_tree_rose/obj_tree_rose.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_cottage_rose",
+        "path": "objects/obj_cottage_rose/obj_cottage_rose.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_cottage_blue",
+        "path": "objects/obj_cottage_blue/obj_cottage_blue.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_flowers",
+        "path": "objects/obj_flowers/obj_flowers.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_bush",
+        "path": "objects/obj_bush/obj_bush.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_lantern",
+        "path": "objects/obj_lantern/obj_lantern.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ruin",
+        "path": "objects/obj_ruin/obj_ruin.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_cozy",
+        "path": "scripts/scr_cozy/scr_cozy.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_garden",
+        "path": "sounds/snd_garden/snd_garden.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_collect",
+        "path": "sounds/snd_collect/snd_collect.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_jump",
+        "path": "sounds/snd_jump/snd_jump.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_rest",
+        "path": "sounds/snd_rest/snd_rest.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_bosque_luciernagas",
+        "path": "rooms/rm_bosque_luciernagas/rm_bosque_luciernagas.yy"
+      }
+    }
+  ],
+  "resourceType": "GMProject",
+  "resourceVersion": "2.0",
+  "RoomOrderNodes": [
+    {
+      "roomId": {
+        "name": "rm_bosque_luciernagas",
+        "path": "rooms/rm_bosque_luciernagas/rm_bosque_luciernagas.yy"
+      }
+    }
+  ],
+  "templateType": "game",
+  "TextureGroups": [
+    {
+      "$GMTextureGroup": "",
+      "%Name": "Default",
+      "autocrop": true,
+      "border": 2,
+      "compressFormat": "bz2",
+      "customOptions": "",
+      "directory": "",
+      "groupParent": null,
+      "isScaled": true,
+      "loadType": "default",
+      "mipsToGenerate": 0,
+      "name": "Default",
+      "resourceType": "GMTextureGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "engine": "GameMaker LTS 2026 / Windows VM",
+  "date": "2026-12-01",
+  "checks": [
+    {
+      "name": "fonts_created",
+      "passed": true,
+      "value": [
+        "@ref font(__newfont0)",
+        "@ref font(__newfont1)",
+        "@ref font(__newfont2)",
+        "@ref font(__newfont3)"
+      ]
+    },
+    {
+      "name": "walk_right_on_ground",
+      "passed": true,
+      "value": [
+        193.06658935546875,
+        304.32000732421875
+      ]
+    },
+    {
+      "name": "jump_rises",
+      "passed": true,
+      "value": 231.12001037597656
+    },
+    {
+      "name": "land_without_overlap",
+      "passed": true,
+      "value": 304.44000244140625
+    },
+    {
+      "name": "land_on_elevated_platform",
+      "passed": true,
+      "value": 256.2400207519531
+    },
+    {
+      "name": "platform_side_blocks_movement",
+      "passed": true,
+      "value": 343.9858703613281
+    },
+    {
+      "name": "altar_unlocks_and_saves",
+      "passed": true,
+      "value": true
+    },
+    {
+      "name": "double_jump_gains_height",
+      "passed": true,
+      "value": [
+        230.82000732421875,
+        158.6400146484375
+      ]
+    },
+    {
+      "name": "fall_returns_to_checkpoint",
+      "passed": true,
+      "value": [
+        480.0,
+        304.0
+      ]
+    },
+    {
+      "name": "firefly_collected",
+      "passed": true,
+      "value": 2.0
+    },
+    {
+      "name": "sanctuary_requires_eight",
+      "passed": true,
+      "value": 2.0
+    },
+    {
+      "name": "sanctuary_restores_and_finishes",
+      "passed": true,
+      "value": true
+    },
+    {
+      "name": "save_roundtrip",
+      "passed": true,
+      "value": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "map_pauses",
+      "passed": true,
+      "value": true
+    },
+    {
+      "name": "map_resumes",
+      "passed": true,
+      "value": false
+    }
+  ]
+}

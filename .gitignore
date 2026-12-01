@@ -1,0 +1,17 @@
+# GameMaker: cachés, compilaciones y preferencias personales
+*.yyz
+*.yymps
+*.exe
+*.win
+*.log
+*.local
+*.resource_order
+*.yydebug
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+Cache/
+cache/
+build/
+output/
