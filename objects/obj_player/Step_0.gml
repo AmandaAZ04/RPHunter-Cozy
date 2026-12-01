@@ -2,6 +2,8 @@ anim_clock++;
 if (respawn_flash > 0) respawn_flash--;
 if (!global.started || global.paused) exit;
 
+walk_speed = global.skills[1] ? 3.25 : 2.65;
+jump_speed = global.skills[2] ? -7.6 : -6.7;
 var _move = (keyboard_check(ord("D")) || keyboard_check(vk_right))
           - (keyboard_check(ord("A")) || keyboard_check(vk_left));
 var _grounded = place_meeting(x, y + 1, obj_solid);

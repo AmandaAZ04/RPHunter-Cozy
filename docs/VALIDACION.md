@@ -7,7 +7,7 @@ Fecha: 1 de diciembre de 2026. Motor: GameMaker LTS 2026, IDE 2026.1.1.34 y runt
 - Compilación nativa sin errores.
 - Carga y ejecución del proyecto en GameMaker.
 - 426 comprobaciones de integridad del proyecto: referencias, objetos, eventos, fotogramas, capas PNG, dimensiones, sonidos y orden de creación de instancias.
-- 15 comprobaciones dentro de la máquina virtual real de GameMaker, sobre una copia aislada con entradas deterministas y archivo de guardado de prueba independiente.
+- 42 comprobaciones dentro de la máquina virtual real de GameMaker, sobre una copia aislada con entradas deterministas y archivo de guardado de prueba independiente.
 
 | Prueba dentro del motor | Resultado |
 | --- | --- |
@@ -17,7 +17,7 @@ Fecha: 1 de diciembre de 2026. Motor: GameMaker LTS 2026, IDE 2026.1.1.34 y runt
 | Aterrizar sin superposición con el terreno | Pasa |
 | Aterrizar en una plataforma elevada | Pasa |
 | Colisión con el costado de una plataforma | Pasa |
-| Descanso, desbloqueo de habilidad y guardado | Pasa |
+| Descanso y guardado | Pasa |
 | Ganar altura adicional con el doble salto | Pasa |
 | Regresar al punto de descanso tras caer | Pasa |
 | Recoger una luciérnaga y registrar su identidad | Pasa |
@@ -34,3 +34,11 @@ El doble salto alcanzó una altura de pies de 158,64 píxeles desde un suelo a 3
 El controlador original del personaje, el terreno, las interacciones y el sistema de guardado se ejecutaron en el motor. Las entradas de teclado se sustituyeron por una secuencia determinista solo en la copia de prueba. Esa automatización y su progreso no están activos en el proyecto entregado.
 
 El audio se compiló y se inicializó dentro del motor; no se certificó su calidad de escucha en todos los dispositivos. No se probaron exportaciones a Android, HTML5, macOS ni consolas.
+
+## Revisión de interfaz y árbol de habilidades
+
+Esta versión añade botones con clic, sombreado, iconos florales y respuesta al pasar el cursor; doble salto gratuito desde el inicio; y un árbol de cinco talentos. Se comprobaron el coste, la falta de luz, los requisitos, la protección contra cobros repetidos, la aplicación de velocidad y salto, el cuarto corazón, la recogida ampliada y la persistencia. También se comprobaron clics para abrir y cerrar pantallas y para comprar una tarjeta.
+
+Se midieron los textos con las fuentes reales del motor en once estados: inicio, ayuda, árbol completo, HUD, pausa, mapa, diálogo, finalización, aviso largo, árbol bloqueado y árbol parcialmente aprendido. Todos quedaron dentro de sus cajas; la reducción de escala mínima observada fue 0,734 y el título principal se mantuvo a escala completa. Las tarjetas bloqueadas y aprendidas conservan sus costes y descripciones dentro de sus bordes.
+
+Los resultados de las 42 pruebas están en `validation_results.json`.

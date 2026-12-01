@@ -12,15 +12,16 @@ Un prototipo original de aventura y plataformas 2D: una aldea entre flores, un b
 2. Pulsa **F5** o el botón **Run / ▶**.
 3. Pulsa **Enter** para comenzar o continuar.
 4. Habla con Elia cerca de las primeras casas.
-5. Descansa con **E** en un altar verde: guarda, recupera corazones y desbloquea el doble salto.
+5. Descansa con **E** en un altar verde: guarda y recupera corazones. El doble salto ya está disponible desde el inicio.
 6. Encuentra al menos **8 de las 12 luciérnagas** y llévalas al santuario de las ruinas, al este. Puedes seguir explorando tras restaurarlo.
 
 | Tecla | Acción |
 | --- | --- |
 | A / D o flechas izquierda / derecha | Caminar |
 | Espacio, W o flecha arriba | Saltar; mantener para un salto más alto |
-| Espacio otra vez en el aire | Doble salto, tras descansar en un altar |
+| Espacio otra vez en el aire | Doble salto, disponible desde el inicio |
 | E | Hablar, descansar o activar el santuario |
+| H | Árbol de habilidades; clic en una tarjeta para aprenderla |
 | M / Tab | Abrir o cerrar el mapa |
 | Esc | Pausa / regresar |
 | R | Volver al último punto de descanso |
@@ -30,12 +31,13 @@ El progreso se guarda localmente al recoger luciérnagas y al descansar. No requ
 
 ## Lo que incluye esta versión
 
-- Personaje con máscara de colisión fija, movimiento suave, salto variable, margen para saltar al borde de una plataforma y doble salto desbloqueable.
+- Personaje con máscara de colisión fija, movimiento suave, salto variable, margen para saltar al borde de una plataforma y doble salto desde el inicio.
 - Un escenario de 3200 × 360 píxeles, con cámara de 640 × 360 y ventana inicial de 1280 × 720.
 - Tres ambientes conectados: Aldea Floral, Bosque de Seda y Ruinas del Alba.
 - Casas, árboles rosados y salvia, flores, faroles, altares y ruinas con recursos visuales propios.
 - Doce luciérnagas coleccionables, conversación con Elia, puntos de descanso y un objetivo final alcanzable.
-- Inicio, HUD, pausa, mapa, pantalla de finalización y guardado local.
+- Inicio, HUD, pausa, mapa, ayuda y finalización con botones clicables, iconos florales y texto medido dentro de sus recuadros.
+- Árbol de cinco talentos con velocidad, saltos mejorados, corazón extra y recogida ampliada; progreso guardado localmente. Consulta `docs/HABILIDADES.md`.
 - Música ambiental y efectos de salto, recogida y descanso, sintetizados para este proyecto.
 
 ## Organización

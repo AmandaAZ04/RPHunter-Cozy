@@ -3,96 +3,264 @@
   "date": "2026-12-01",
   "checks": [
     {
-      "name": "fonts_created",
-      "passed": true,
       "value": [
-        "@ref font(__newfont0)",
         "@ref font(__newfont1)",
         "@ref font(__newfont2)",
-        "@ref font(__newfont3)"
-      ]
+        "@ref font(__newfont3)",
+        "@ref font(__newfont4)"
+      ],
+      "name": "fonts_created",
+      "passed": true
     },
     {
-      "name": "walk_right_on_ground",
-      "passed": true,
+      "value": true,
+      "name": "double_jump_available_on_start",
+      "passed": true
+    },
+    {
       "value": [
         193.06658935546875,
         304.32000732421875
-      ]
+      ],
+      "name": "walk_right_on_ground",
+      "passed": true
     },
     {
+      "value": 231.12001037597656,
       "name": "jump_rises",
-      "passed": true,
-      "value": 231.12001037597656
+      "passed": true
     },
     {
+      "value": 304.44000244140625,
       "name": "land_without_overlap",
-      "passed": true,
-      "value": 304.44000244140625
+      "passed": true
     },
     {
+      "value": 256.2400207519531,
       "name": "land_on_elevated_platform",
-      "passed": true,
-      "value": 256.2400207519531
+      "passed": true
     },
     {
+      "value": 343.9858703613281,
       "name": "platform_side_blocks_movement",
-      "passed": true,
-      "value": 343.9858703613281
+      "passed": true
     },
     {
+      "value": true,
       "name": "altar_unlocks_and_saves",
-      "passed": true,
-      "value": true
+      "passed": true
     },
     {
-      "name": "double_jump_gains_height",
-      "passed": true,
       "value": [
         230.82000732421875,
         158.6400146484375
-      ]
+      ],
+      "name": "double_jump_gains_height",
+      "passed": true
     },
     {
-      "name": "fall_returns_to_checkpoint",
-      "passed": true,
       "value": [
         480.0,
         304.0
-      ]
+      ],
+      "name": "fall_returns_to_checkpoint",
+      "passed": true
     },
     {
+      "value": 2.0,
       "name": "firefly_collected",
-      "passed": true,
-      "value": 2.0
+      "passed": true
     },
     {
+      "value": 2.0,
       "name": "sanctuary_requires_eight",
-      "passed": true,
-      "value": 2.0
+      "passed": true
     },
     {
+      "value": true,
       "name": "sanctuary_restores_and_finishes",
-      "passed": true,
-      "value": true
+      "passed": true
     },
     {
-      "name": "save_roundtrip",
-      "passed": true,
       "value": [
         1.0,
         1.0
-      ]
+      ],
+      "name": "save_roundtrip",
+      "passed": true
     },
     {
+      "value": true,
       "name": "map_pauses",
-      "passed": true,
-      "value": true
+      "passed": true
     },
     {
+      "value": false,
       "name": "map_resumes",
-      "passed": true,
-      "value": false
+      "passed": true
+    },
+    {
+      "value": 0.0,
+      "name": "skill_cannot_buy_without_light",
+      "passed": true
+    },
+    {
+      "value": false,
+      "name": "skill_requires_parent_dons",
+      "passed": true
+    },
+    {
+      "value": 9.0,
+      "name": "skill_speed_purchase",
+      "passed": true
+    },
+    {
+      "value": 7.0,
+      "name": "skill_duplicate_not_charged",
+      "passed": true
+    },
+    {
+      "value": 3.25,
+      "name": "skill_speed_applies",
+      "passed": true
+    },
+    {
+      "value": -7.6,
+      "name": "skill_jump_applies",
+      "passed": true
+    },
+    {
+      "value": 2.0,
+      "name": "skill_heart_applies",
+      "passed": true
+    },
+    {
+      "value": 3.0,
+      "name": "skill_aura_purchase",
+      "passed": true
+    },
+    {
+      "value": 10.0,
+      "name": "skill_aura_reaches_distant_firefly",
+      "passed": true
+    },
+    {
+      "value": true,
+      "name": "skills_persist",
+      "passed": true
+    },
+    {
+      "value": true,
+      "name": "click_opens_skills",
+      "passed": true
+    },
+    {
+      "value": false,
+      "name": "click_closes_skills",
+      "passed": true
+    },
+    {
+      "value": true,
+      "name": "click_opens_help",
+      "passed": true
+    },
+    {
+      "value": true,
+      "name": "help_returns_to_pause",
+      "passed": true
+    },
+    {
+      "value": [
+        10.0,
+        1.0
+      ],
+      "name": "text_title_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        20.0,
+        1.0
+      ],
+      "name": "text_help_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        21.0,
+        0.8305839999999999
+      ],
+      "name": "text_skill_tree_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        10.0,
+        0.7339040223999997
+      ],
+      "name": "text_hud_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        16.0,
+        0.7339040223999997
+      ],
+      "name": "text_pause_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        15.0,
+        0.7339040223999997
+      ],
+      "name": "text_map_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        12.0,
+        0.7339040223999997
+      ],
+      "name": "text_dialog_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        13.0,
+        0.7339040223999997
+      ],
+      "name": "text_ending_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        11.0,
+        0.7339040223999997
+      ],
+      "name": "text_long_notice_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        21.0,
+        0.8305839999999999
+      ],
+      "name": "text_locked_skill_tree_fits",
+      "passed": true
+    },
+    {
+      "value": [
+        21.0,
+        0.8305839999999999
+      ],
+      "name": "text_partial_skill_tree_fits",
+      "passed": true
+    },
+    {
+      "value": true,
+      "name": "click_buys_skill_card",
+      "passed": true
     }
   ]
 }

@@ -1,7 +1,7 @@
 phase += .045;
 if (!global.started || global.paused) exit;
 var _player = instance_find(obj_player, 0);
-if (point_distance(x, y - 5, _player.x, _player.y - 17) < 23) {
+if (point_distance(x, y - 5, _player.x, _player.y - 17) < (global.skills[4] ? 45 : 23)) {
     variable_struct_set(global.fireflies, seed_key, true);
     global.firefly_count++;
     audio_play_sound(snd_collect, 2, false);

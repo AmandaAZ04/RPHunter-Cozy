@@ -15,7 +15,7 @@ La rúbrica adjunta contiene cinco criterios de seis puntos cada uno (30 puntos 
 1. Muestra el proyecto abierto y las carpetas de recursos.
 2. Ejecuta y señala el personaje, las casas, los árboles y el fondo.
 3. Camina en ambas direcciones y demuestra el salto sobre una plataforma.
-4. Conversa con Elia y descansa en el altar verde; muestra el doble salto.
+4. Conversa con Elia y descansa en el altar verde; muestra el doble salto y el árbol con H.
 5. Recoge una luciérnaga y muestra el contador.
 6. Abre el mapa y la pausa.
 7. Explica que es un prototipo y distingue lo implementado de las mecánicas futuras de la planificación.
